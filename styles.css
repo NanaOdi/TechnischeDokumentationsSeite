@@ -1,0 +1,102 @@
+/*Styles*/
+main{
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+.wrapper{
+    display: flex;
+    height: 100%;
+    overflow: hidden;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+}
+.wrapper-inner{
+    width: 90%;
+    margin: 0px auto;
+    flex: 1 0 80%;
+}
+.wrapper-inner section{
+    margin-bottom: 4rem;
+}
+#navbar{
+    background-color: rgb(57, 74, 72);
+    color: #fefefe;
+    font-size: 1.1rem;
+    flex: 1 0 20%;
+}
+#navbar h1{
+    margin-block-start: 0;
+    margin-block-end: 0;
+}
+#navbar a{
+    color: #F5B041;
+    text-decoration: none;
+}
+#navbar ul{
+    margin-block-end: 0px;
+    margin-block-start: 0px;
+    margin-inline-start: 0px;
+    margin-inline-end: opx;
+    padding-inline-start: 0px;
+}
+#navbar li{
+    list-style: none;
+    padding: 1rem 0 1rem 1.5rem;
+    border-top: 1px solid #fefefe;
+    width: 100%;
+ }
+ h3{
+    font-size: 1.3rem;
+ }
+ @media(max-width: 767px){
+    .wrapper{
+        flex-direction: column;
+    }
+    #navbar{
+        padding: 0;
+        flex: 1 0 15%;
+    }
+    #navbar ul{
+        overflow-y: auto;
+        height: 3.5rem;
+        display: flex;
+        flex-direction: row;
+        margin: 0 auto;
+        width: 86%;
+    }
+    #navbar ul::before{
+        position: fixed;
+        content: "<";
+        left: 0.5rem;
+        font-size: 1.5rem;
+    }
+    #navbar ul::after{
+        position: fixed;
+        content: ">";
+        right: 0.5rem;
+        font-size: 1.5rem;
+    }
+    #navbar li{
+        font-size: 1rem;
+        white-space: nowrap;
+        padding: 0 2rem 0 0;
+    }
+    #navbar header{
+        padding: 0.5rem 0 0.5rem 1.5rem;
+    }
+    .main-section header{
+        padding-top: 0.5rem;
+    }
+ }
+ @media(min-width: 767px){
+    #navbar ul:last-child{
+        border-bottom: 1px solid #fefefa;
+    }
+    #navbar header{
+        margin-top: 3rem;
+        padding: 0 0 1rem 1.5rem;
+    }
+ }
